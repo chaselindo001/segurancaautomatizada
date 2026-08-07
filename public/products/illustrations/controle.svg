@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#eef4fc"/>
+  <circle cx="200" cy="190" r="150" fill="#e2ecfa"/>
+  <rect x="155" y="110" width="90" height="180" rx="18" fill="#0f1f38"/>
+  <rect x="167" y="128" width="66" height="40" rx="6" fill="#3b82f6"/>
+  <circle cx="200" cy="148" r="6" fill="#f5a623"/>
+  <circle cx="180" cy="200" r="16" rx="16" fill="#164a94"/>
+  <circle cx="220" cy="200" r="16" fill="#164a94"/>
+  <circle cx="180" cy="238" r="16" fill="#164a94"/>
+  <circle cx="220" cy="238" r="16" fill="#164a94"/>
+  <text x="200" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#4a5d7c">Controle remoto</text>
+</svg>
